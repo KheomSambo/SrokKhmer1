@@ -1,0 +1,341 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  width: 100%;
+  height: 550vh;
+}
+.navbar {
+  width: 100%;
+  display: flex;
+  position: sticky;
+  top: 0;
+  justify-content: space-between;
+  padding-left: 100px;
+  padding-right: 50px;
+  background-color: rgb(211, 222, 219);
+}
+.navbar .logo {
+  width: 25%;
+}
+.navbar .logo a {
+  text-decoration: none;
+  color: red;
+  font-size: 30px;
+}
+.navbar .responsive-nav {
+  display: flex;
+  width: 75%;
+  justify-content: space-between;
+}
+.navbar .responsive-nav .nav-center {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+.navbar .responsive-nav .nav-center li a {
+  text-decoration: none;
+  padding: 25px 10px;
+  font-size: 15px;
+  display: block;
+  font-weight: bold;
+}
+.navbar .nav-right {
+  display: flex;
+  align-items: center;
+}
+.navbar .nav-right .search-box input {
+  outline: none;
+}
+.navbar .nav-right .search-box i {
+  color: rgb(7, 103, 103);
+  padding: 0 5px;
+}
+.navbar .nav-right i {
+  color: rgb(24, 90, 90);
+  padding-left: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.navbar .responsive-nav .nav-center li:hover a {
+  background-color: rgb(176, 31, 31);
+  transition: all 0.3s linear;
+}
+.navbar .hambugar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  background-color: black;
+  color: white;
+  padding: 8px 11px;
+  animation: hambugar 1s linear infinite alternate;
+  margin: 10px;
+  display: none;
+}
+@keyframes hambugar {
+  form {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.2);
+  }
+}
+.ing-container{
+  width: 100%;
+  height: 91vh;
+  background-image: url("APJ.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.ing-container .modal{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.ing-container .modal h1{
+  color: aliceblue;
+  font-size: 50px;
+  text-shadow: 5px 5px 10px black;
+}
+.ing-container .modal h2{
+  color:aliceblue;
+  font-size: 30px;
+  margin-top: 5px;
+  text-shadow: 5px 5px 10px black;
+}
+.ing-container .modal p{
+  color:aliceblue;
+  font-size: 20px;
+  text-shadow: 5px 5px 10px black;
+  margin-top: 5px;
+}
+.ing-container .modal a{
+  display: block;
+  padding: 15px 15px;
+  border: 1px solid black;
+  font-size: 15px;
+  transition: all 0.3s linear;
+  background-color: aliceblue;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: bold;
+ text-decoration: none;
+
+}
+.ing-container .modal a:hover{
+  background-color: tomato;
+}
+.capital{
+  width: 100%;
+  max-width: 70%;
+  height: 100vh;
+  margin: auto;
+  background-color: antiquewhite;
+  border-bottom: 1px solid black;
+}
+.capital .detail{
+  display: flex;
+  flex-direction: column;
+  height: 85%;
+  align-items: center;
+  justify-content: center;
+  padding: 0 100px;
+}
+.title{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 15%;
+  align-items:center ;
+  justify-content: flex-end;
+}
+.capital .detail img{
+  width: 75%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+/* .capital .detail*/ .btn{
+  display: block;
+  width: 120px;
+  padding: 15px 0;
+  border: 1px solid black;
+  text-align: center;
+  background-color: rgb(54, 43, 27);
+  color:aliceblue;
+  margin-top: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+/* .capital .detail*/ .btn:hover{ 
+  background-color: rgb(88, 81, 198);
+  transition: all 0.1s linear;
+}
+.title .line{
+  width: 250px;
+  height: 5px;
+  background-color: red;
+  margin-top: 3px;
+}
+.city {
+  width: 100%;
+  max-width: 70%;
+ background-color: antiquewhite;
+ margin: auto;
+ height: 100vh;
+}
+.city .detail{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  width: 80%;
+  height: 85%;
+  margin: auto;
+  gap: 50px;
+  /* align-items: center;
+  justify-content: center; */
+}
+.city .content-city{
+  display: flex;
+  width: 
+  100%;
+flex-direction: column;
+background-color: aliceblue;
+height: 80%;
+justify-content: space-between;
+margin: auto;
+padding: 10px 20px;
+align-items: center;
+box-shadow: 2px 0px 5px #574040;
+transition: all 0.1s linear;
+border-radius: 6px;
+}
+.city .content-city:hover{
+  box-shadow: 0px 2px 5px #574040;
+transition: all 0.1s linear;
+}
+.city .detail img{
+  width: 100%;
+}
+
+@media (max-width: 1280px) {
+.city{
+  max-width: 90%;
+}
+  .navbar .hambugar {
+    display: block;
+  }
+  .navbar .responsive-nav {
+    position: fixed;
+    flex-direction: column;
+    top: -80%;
+    background-color: rgb(227, 221, 234);
+    opacity: 0.9;
+    transition: top 0.3s ease;
+  }
+  .navbar .responsive-nav.active {
+    top: 11%;
+  }
+  .navbar .responsive-nav .nav-center {
+    flex-direction: column;
+    width: 100%;
+    display: block;
+    text-align: center;
+  }
+  .navbar .nav-right {
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .city .detail{
+    display: block;
+    
+  }
+  .city{
+ height: auto;
+ padding: 15px;
+}
+.city .content-city{
+  margin: 10px;
+}
+  /* .navbar {
+    padding-left: 20px;
+    padding-right: 20px;
+    flex-wrap: wrap;
+  }
+
+  .navbar .logo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .navbar .responsive-nav {
+    flex-direction: column;
+    top: -100%;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(245, 245, 245);
+    z-index: 999;
+  }
+
+  .navbar .responsive-nav.active {
+    top: 60px;
+  }
+
+  .navbar .responsive-nav .nav-center {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .navbar .responsive-nav .nav-center li {
+    width: 100%;
+  }
+
+  .navbar .nav-right {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .navbar .hambugar {
+    display: block;
+  } */
+
+  .capital {
+    max-width: 90%;
+    height: auto;
+    padding: 20px 10px;
+  }
+
+  .capital .detail {
+    padding: 0 20px;
+  }
+
+  .capital .detail img {
+    width: 100%;
+  }
+
+  .ing-container .modal h1 {
+    font-size: 35px;
+  }
+
+  .ing-container .modal h2 {
+    font-size: 25px;
+  }
+
+  .ing-container .modal p {
+    font-size: 18px;
+  }
+}
+
